@@ -18,7 +18,7 @@
 
 ### 👨‍💻 About Me
 - 🎓 **B.Tech in Information Science & Engineering** — Don Bosco Institute of Technology (VTU), Bengaluru (**8.33 CGPA**)
-- 🛡️ **Incoming MSc Cyber Security** — **University of Surrey**, Guildford, UK *(Feb 2027 intake)*
+<!-- - 🛡️ **Incoming MSc Cyber Security** — **University of Surrey**, Guildford, UK *(Feb 2027 intake)* -->
 - 🔍 **Currently Exploring:** Network security, packet inspection with **Wireshark**, Linux internals, **Kali Linux** labs, and hands-on **TryHackMe** rooms
 - 💻 **Environment:** MacBook Air M5 running Kali Linux via UTM
 - 📫 **Reach me:** `abhinandandesai1522` *(update with your LinkedIn/email below)*
