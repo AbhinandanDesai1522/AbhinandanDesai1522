@@ -2,7 +2,7 @@
 
 <!-- Animated Typing Header -->
 <a href="https://github.com/AbhinandanDesai1522">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Abhinandan+Desai+(Abhi);Incoming+MSc+Cyber+Security+%40+Univ+of+Surrey;Cybersecurity+Labs+%7C+AI+RAG+%7C+Networking;Bengaluru+%E2%9E%9C+Guildford%2C+UK" alt="Typing SVG" />
+  <!-- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Abhinandan+Desai+(Abhi);Incoming+MSc+Cyber+Security+%40+Univ+of+Surrey;Cybersecurity+Labs+%7C+AI+RAG+%7C+Networking;Bengaluru+%E2%9E%9C+Guildford%2C+UK" alt="Typing SVG" /> -->
 </a>
 
 <p align="center">
